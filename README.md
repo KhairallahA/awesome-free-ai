@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Verified free services](https://img.shields.io/badge/verified_free_services-142-6C5CE7?style=flat-square)](#-contents)
+[![Verified free services](https://img.shields.io/badge/verified_free_services-143-6C5CE7?style=flat-square)](#-contents)
 [![Free LLM APIs](https://img.shields.io/badge/free_LLM_APIs-94-6C5CE7?style=flat-square)](#-free-llm--chat-apis-94)
 [![$0 model endpoints](https://img.shields.io/badge/$0_model_endpoints-110-00B894?style=flat-square)](models/README.md)
 [![No card](https://img.shields.io/badge/no_credit_card-71-00B894?style=flat-square)](#-contents)
@@ -24,7 +24,7 @@
 
 ## ⚡ What is this?
 
-Every way to use AI for $0 in December 2026, in one place: **142 free services** in 7 categories, **94 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
+Every way to use AI for $0 in December 2026, in one place: **143 free services** in 7 categories, **94 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
 
 Each row has the exact free offer, the **honest limits**, whether a card is needed, and a **proof link** to the provider's own page. Offers that ended this year are not listed.
 
@@ -32,7 +32,7 @@ Each row has the exact free offer, the **honest limits**, whether a card is need
 |---|---|
 | 🟢 Always free (63) | A permanent free tier or free models |
 | 🔁 Renews (38) | Free credits that refill daily or monthly |
-| 🎁 One-time (41) | Sign-up credit or trial. Good for testing, not for living on |
+| 🎁 One-time (42) | Sign-up credit or trial. Good for testing, not for living on |
 | ✅ / 💳 / ❔ | No card needed / card needed / not stated by the provider |
 
 > **How the numbers work.** 110 endpoints (89 unique model names) are $0 to call. A further 542 are callable through providers that cover them with a free-credit balance, and we list those separately instead of counting them as "free".
@@ -84,7 +84,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | 👨‍💻 Free coding agents & IDEs | **11** | [jump](#-free-coding-agents--ides-11) · [page](providers/coding.md) |
 | 🎨 Image, video & voice APIs | **8** | [jump](#-image-video--voice-apis-8) · [page](providers/media.md) |
 | 🧬 Embeddings & rerank | **3** | [jump](#-embeddings--rerank-3) · [page](providers/embed.md) |
-| 🔎 Search & scraping for agents | **9** | [jump](#-search--scraping-for-agents-9) · [page](providers/search.md) |
+| 🔎 Search & scraping for agents | **10** | [jump](#-search--scraping-for-agents-10) · [page](providers/search.md) |
 | ⚡ Free GPUs & notebooks | **4** | [jump](#-free-gpus--notebooks-4) · [page](providers/gpu.md) |
 | 💻 Run it locally (unlimited) | **13** | [jump](#-run-it-locally-unlimited-13) · [page](providers/local.md) |
 
@@ -224,7 +224,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | [**Mixedbread**](https://www.mixedbread.com) | 🎁 One-time | $5 in one-time credits on the free Starter plan | — | No card required; credits do not renew; 100 queries/min; upgrade needed once credits run out | ✅ | [proof](https://www.mixedbread.com/pricing) |
 | [**Voyage AI**](https://www.voyageai.com) | 🎁 One-time | First 200M tokens free per account on voyage-4 models; 50M on voyage-finance-2 and voyage-law-2 | — | One-time allowance per model, not monthly; older models get no free tokens; free tokens exclude Batch API | ❔ | [proof](https://docs.voyageai.com/docs/pricing) |
 
-## 🔎 Search & scraping for agents (9)
+## 🔎 Search & scraping for agents (10)
 
 | Service | Type | What you get for $0 | Limits (honest) | Card | Source |
 |---|---|---|---|---|---|
@@ -236,6 +236,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | [**Exa**](https://exa.ai) | 🔁 Renews | $10 of free credits per month plus a $10 sign-up bonus on the free Starter plan | No payment method required; about 2,500 Lite searches per month; 10 search QPS | ✅ | [proof](https://exa.ai/pricing) |
 | [**Firecrawl**](https://www.firecrawl.dev) | 🔁 Renews | Free plan: 1,000 credits per month | No card required; 2 concurrent requests; low rate limits; about 500 searches or 1,000 pages | ✅ | [proof](https://www.firecrawl.dev/pricing) |
 | [**Tavily**](https://tavily.com) | 🔁 Renews | 1,000 free API credits per month | No credit card required; credits reset on the first day of each month | ✅ | [proof](https://tavily.com/pricing) |
+| [**GetYouTubeTranscript**](https://getyoutubetranscript.com) | 🎁 One-time | 100 free credits on sign-up for the YouTube transcript, search, channel and playlist API (1 credit per transcript) | One-time grant; free website transcripts capped at 5 a day; card requirement not stated | ❔ | [proof](https://getyoutubetranscript.com/youtube-transcript-api) |
 | [**Serper**](https://serper.dev) | 🎁 One-time | 2,500 free queries on sign-up | No credit card required; page does not state that free queries renew | ✅ | [proof](https://serper.dev/) |
 
 ## ⚡ Free GPUs & notebooks (4)
