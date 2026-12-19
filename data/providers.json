@@ -700,6 +700,20 @@
   "checked": "2026-12-15"
  },
  {
+  "id": "getyoutubetranscript",
+  "name": "GetYouTubeTranscript",
+  "cat": "search",
+  "tier": "trial",
+  "url": "https://getyoutubetranscript.com",
+  "base_url": "",
+  "free": "100 free credits on sign-up for the YouTube transcript, search, channel and playlist API (1 credit per transcript)",
+  "limits": "One-time grant; free website transcripts capped at 5 a day; card requirement not stated",
+  "card": null,
+  "openai_compatible": null,
+  "evidence_url": "https://getyoutubetranscript.com/youtube-transcript-api",
+  "checked": "2026-12-19"
+ },
+ {
   "id": "searxng",
   "name": "SearXNG (self-hosted)",
   "cat": "search",
