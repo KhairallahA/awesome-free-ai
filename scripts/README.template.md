@@ -85,7 +85,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 
 ## 🔍 How this list is checked
 
-- Every row was checked on 2026-12-15 against the provider's **own** pricing, docs or FAQ page. The "proof" link is that page.
+- The initial list was checked on 2026-12-15. See the `checked` field in [data/providers.json](data/providers.json) for each row’s date. Each free claim is checked against the provider's **own** pricing, docs or FAQ page. The "proof" link is that page.
 - Rows where the official page showed no free offer, or the page could not be read, were dropped instead of kept with a footnote.
 - Model counts are never typed by hand: `scripts/build.py` computes them from `data/models.json`, pulled from the providers' public `/models` APIs.
 - `python scripts/check_links.py` re-checks every URL. Free tiers change weekly: if one broke, open an issue.
