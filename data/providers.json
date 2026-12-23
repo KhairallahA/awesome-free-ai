@@ -1302,6 +1302,20 @@
   "checked": "2026-12-15"
  },
  {
+  "id": "dl-new",
+  "name": "dl.new",
+  "cat": "llm",
+  "tier": "renewable",
+  "url": "https://dl.new/free",
+  "base_url": "https://api.dl.new/v1",
+  "free": "Free plan: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied), one key for any coding agent",
+  "limits": "GitHub sign-in with account-age check, one Free account per person; resets Monday 00:00 UTC; requests pause at the limit; cached input counts 2%",
+  "card": false,
+  "openai_compatible": true,
+  "evidence_url": "https://dl.new/free",
+  "checked": "2026-12-23"
+ },
+ {
   "id": "gonka-broker",
   "name": "Gonka Broker",
   "cat": "llm",

@@ -4,10 +4,10 @@
 
 <br/>
 
-[![Verified free services](https://img.shields.io/badge/verified_free_services-142-6C5CE7?style=flat-square)](#-contents)
-[![Free LLM APIs](https://img.shields.io/badge/free_LLM_APIs-94-6C5CE7?style=flat-square)](#-free-llm--chat-apis-94)
+[![Verified free services](https://img.shields.io/badge/verified_free_services-143-6C5CE7?style=flat-square)](#-contents)
+[![Free LLM APIs](https://img.shields.io/badge/free_LLM_APIs-95-6C5CE7?style=flat-square)](#-free-llm--chat-apis-95)
 [![$0 model endpoints](https://img.shields.io/badge/$0_model_endpoints-110-00B894?style=flat-square)](models/README.md)
-[![No card](https://img.shields.io/badge/no_credit_card-71-00B894?style=flat-square)](#-contents)
+[![No card](https://img.shields.io/badge/no_credit_card-72-00B894?style=flat-square)](#-contents)
 [![Last checked](https://img.shields.io/badge/checked-2026--12--15-1f7a5a?style=flat-square)](#-how-this-list-is-checked)
 [![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
 
@@ -24,14 +24,14 @@
 
 ## ⚡ What is this?
 
-Every way to use AI for $0 in December 2026, in one place: **142 free services** in 7 categories, **94 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
+Every way to use AI for $0 in December 2026, in one place: **143 free services** in 7 categories, **95 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
 
 Each row has the exact free offer, the **honest limits**, whether a card is needed, and a **proof link** to the provider's own page. Offers that ended this year are not listed.
 
 | Symbol | Meaning |
 |---|---|
 | 🟢 Always free (63) | A permanent free tier or free models |
-| 🔁 Renews (38) | Free credits that refill daily or monthly |
+| 🔁 Renews (39) | Free credits that refill daily or monthly |
 | 🎁 One-time (41) | Sign-up credit or trial. Good for testing, not for living on |
 | ✅ / 💳 / ❔ | No card needed / card needed / not stated by the provider |
 
@@ -80,7 +80,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 
 | Section | Entries | Go |
 |---|---|---|
-| 🧠 Free LLM & chat APIs | **94** | [jump](#-free-llm--chat-apis-94) · [page](providers/llm.md) |
+| 🧠 Free LLM & chat APIs | **95** | [jump](#-free-llm--chat-apis-95) · [page](providers/llm.md) |
 | 👨‍💻 Free coding agents & IDEs | **11** | [jump](#-free-coding-agents--ides-11) · [page](providers/coding.md) |
 | 🎨 Image, video & voice APIs | **8** | [jump](#-image-video--voice-apis-8) · [page](providers/media.md) |
 | 🧬 Embeddings & rerank | **3** | [jump](#-embeddings--rerank-3) · [page](providers/embed.md) |
@@ -88,7 +88,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | ⚡ Free GPUs & notebooks | **4** | [jump](#-free-gpus--notebooks-4) · [page](providers/gpu.md) |
 | 💻 Run it locally (unlimited) | **13** | [jump](#-run-it-locally-unlimited-13) · [page](providers/local.md) |
 
-## 🧠 Free LLM & chat APIs (94)
+## 🧠 Free LLM & chat APIs (95)
 
 | Service | Type | What you get for $0 | OpenAI-compatible base URL | Limits (honest) | Card | Source |
 |---|---|---|---|---|---|---|
@@ -135,6 +135,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | [**Cloudflare Workers AI**](https://developers.cloudflare.com/workers-ai/) | 🔁 Renews | 10,000 Neurons per day at no charge on the Workers Free plan | `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1` | Resets daily at 00:00 UTC; above 10,000 Neurons/day needs Workers Paid plan; some models require paid billing | ✅ | [proof](https://developers.cloudflare.com/workers-ai/platform/pricing/) |
 | [**Cloudflare Workers AI**](https://dash.cloudflare.com/) | 🔁 Renews | 10,000 Neurons per day at no charge on the Workers Free plan | `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1` | Resets daily at 00:00 UTC; above the free allocation you must upgrade to Workers Paid; standard limit 20 RPM | ❔ | [proof](https://developers.cloudflare.com/workers-ai/platform/pricing/) |
 | [**Cohere**](https://dashboard.cohere.com) | 🔁 Renews | Free trial API key, limited to 1,000 API calls a month | `https://api.cohere.ai/compatibility/v1` | Trial keys are rate limited (e.g. 20 req/min on Chat) and not permitted for production or commercial purposes | ✅ | [proof](https://docs.cohere.com/docs/rate-limits) |
+| [**dl.new**](https://dl.new/free) | 🔁 Renews | Free plan: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied), one key for any coding agent | `https://api.dl.new/v1` | GitHub sign-in with account-age check, one Free account per person; resets Monday 00:00 UTC; requests pause at the limit; cached input counts 2% | ✅ | [proof](https://dl.new/free) |
 | [**Gonka Broker**](https://gonkabroker.com) | 🔁 Renews | At least 1M tokens per month on any model, renewed every calendar month | `https://proxy.gonkabroker.com/v1` | No credit card; sign-up mentions adding a card for paid use; free tokens spent first if you top up | ✅ | [proof](https://gonkabroker.com) |
 | [**IBM watsonx.ai (Lite plan)**](https://www.ibm.com/products/watsonx-ai/pricing) | 🔁 Renews | Free plan: up to 300,000 foundation model tokens per month | — | Free plan also lists up to 20 CUH per month; card requirement not stated on pricing page | ❔ | [proof](https://www.ibm.com/products/watsonx-ai/pricing) |
 | [**Inferbase**](https://inferbase.ai) | 🔁 Renews | 5,000 requests a month free | `https://api.inferbase.ai/v1` | No card; gateway that routes across models | ✅ | [proof](https://inferbase.ai) |
