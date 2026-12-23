@@ -4,10 +4,10 @@
 
 <br/>
 
-[![Verified free services](https://img.shields.io/badge/verified_free_services-142-6C5CE7?style=flat-square)](#-contents)
+[![Verified free services](https://img.shields.io/badge/verified_free_services-143-6C5CE7?style=flat-square)](#-contents)
 [![Free LLM APIs](https://img.shields.io/badge/free_LLM_APIs-94-6C5CE7?style=flat-square)](#-free-llm--chat-apis-94)
 [![$0 model endpoints](https://img.shields.io/badge/$0_model_endpoints-110-00B894?style=flat-square)](models/README.md)
-[![No card](https://img.shields.io/badge/no_credit_card-71-00B894?style=flat-square)](#-contents)
+[![No card](https://img.shields.io/badge/no_credit_card-72-00B894?style=flat-square)](#-contents)
 [![Last checked](https://img.shields.io/badge/checked-2026--12--15-1f7a5a?style=flat-square)](#-how-this-list-is-checked)
 [![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
 
@@ -24,14 +24,14 @@
 
 ## ⚡ What is this?
 
-Every way to use AI for $0 in December 2026, in one place: **142 free services** in 7 categories, **94 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
+Every way to use AI for $0 in December 2026, in one place: **143 free services** in 7 categories, **94 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
 
 Each row has the exact free offer, the **honest limits**, whether a card is needed, and a **proof link** to the provider's own page. Offers that ended this year are not listed.
 
 | Symbol | Meaning |
 |---|---|
 | 🟢 Always free (63) | A permanent free tier or free models |
-| 🔁 Renews (38) | Free credits that refill daily or monthly |
+| 🔁 Renews (39) | Free credits that refill daily or monthly |
 | 🎁 One-time (41) | Sign-up credit or trial. Good for testing, not for living on |
 | ✅ / 💳 / ❔ | No card needed / card needed / not stated by the provider |
 
@@ -82,7 +82,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 |---|---|---|
 | 🧠 Free LLM & chat APIs | **94** | [jump](#-free-llm--chat-apis-94) · [page](providers/llm.md) |
 | 👨‍💻 Free coding agents & IDEs | **11** | [jump](#-free-coding-agents--ides-11) · [page](providers/coding.md) |
-| 🎨 Image, video & voice APIs | **8** | [jump](#-image-video--voice-apis-8) · [page](providers/media.md) |
+| 🎨 Image, video & voice APIs | **9** | [jump](#-image-video--voice-apis-9) · [page](providers/media.md) |
 | 🧬 Embeddings & rerank | **3** | [jump](#-embeddings--rerank-3) · [page](providers/embed.md) |
 | 🔎 Search & scraping for agents | **9** | [jump](#-search--scraping-for-agents-9) · [page](providers/search.md) |
 | ⚡ Free GPUs & notebooks | **4** | [jump](#-free-gpus--notebooks-4) · [page](providers/gpu.md) |
@@ -203,12 +203,13 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | [**OpenHands**](https://github.com/OpenHands/OpenHands) | 🟢 Always free | Free, open-source (MIT) self-hosted developer agent | Bring your own model; optional paid OpenHands Cloud | ✅ | [proof](https://github.com/OpenHands/OpenHands) |
 | [**Qwen Code**](https://github.com/QwenLM/qwen-code) | 🟢 Always free | Free, open-source (Apache-2.0) terminal coding agent | Tool is free; Qwen OAuth now needs a Plus or Pro subscription, otherwise bring your own API key or local model | ✅ | [proof](https://github.com/QwenLM/qwen-code) |
 
-## 🎨 Image, video & voice APIs (8)
+## 🎨 Image, video & voice APIs (9)
 
 | Service | Type | What you get for $0 | Limits (honest) | Card | Source |
 |---|---|---|---|---|---|
 | [**Cartesia**](https://cartesia.ai) | 🟢 Always free | Free plan at $0/month: 20K credits per month plus $1 prepaid agents per month | Commercial use needs a paid plan from $5/month | ✅ | [proof](https://www.cartesia.ai/pricing) |
 | [**ElevenLabs**](https://elevenlabs.io) | 🟢 Always free | Free plan at $0/month with 10k credits per month | Commercial license starts on Starter plan; free plan has limited concurrent requests | ✅ | [proof](https://elevenlabs.io/pricing) |
+| [**LightCanvas AI**](https://lightcanvasai.com/en/image-generation-api/) | 🔁 Renews | 10 standard images per day shared by text-to-image and image-to-image | Verified email or Google sign-in. Resets at 00:00 UTC. Download within 1 hour. HD is paid. | ✅ | [proof](https://lightcanvasai.com/en/pricing/) |
 | [**AssemblyAI**](https://www.assemblyai.com) | 🎁 One-time | Free tier: up to 185 hours of pre-recorded and up to 333 hours of streaming transcription | No credit card required; free accounts limited to 5 parallel jobs | ✅ | [proof](https://www.assemblyai.com/pricing) |
 | [**Deepgram**](https://deepgram.com) | 🎁 One-time | $200 free credit, then pay as you go | One-time credit; no credit card required; credit does not expire | ✅ | [proof](https://deepgram.com/pricing) |
 | [**Gladia**](https://www.gladia.io) | 🎁 One-time | Start with 50 euro in free credits | One-time credit; pay as you go afterwards | ❔ | [proof](https://www.gladia.io/pricing) |
@@ -275,7 +276,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 
 ## 🔍 How this list is checked
 
-- Every row was checked on 2026-12-15 against the provider's **own** pricing, docs or FAQ page. The "proof" link is that page.
+- The initial list was checked on 2026-12-15. See the `checked` field in [data/providers.json](data/providers.json) for each row’s date. Each free claim is checked against the provider's **own** pricing, docs or FAQ page. The "proof" link is that page.
 - Rows where the official page showed no free offer, or the page could not be read, were dropped instead of kept with a footnote.
 - Model counts are never typed by hand: `scripts/build.py` computes them from `data/models.json`, pulled from the providers' public `/models` APIs.
 - `python scripts/check_links.py` re-checks every URL. Free tiers change weekly: if one broke, open an issue.
