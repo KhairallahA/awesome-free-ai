@@ -574,6 +574,20 @@
   "checked": "2026-12-15"
  },
  {
+  "id": "lightcanvas-ai",
+  "name": "LightCanvas AI",
+  "cat": "media",
+  "tier": "renewable",
+  "url": "https://lightcanvasai.com/en/image-generation-api/",
+  "base_url": "",
+  "free": "10 standard images per day shared by text-to-image and image-to-image",
+  "limits": "Verified email or Google sign-in. Resets at 00:00 UTC. Download within 1 hour. HD is paid.",
+  "card": false,
+  "openai_compatible": false,
+  "evidence_url": "https://lightcanvasai.com/en/pricing/",
+  "checked": "2026-12-23"
+ },
+ {
   "id": "jina",
   "name": "Jina AI (Embeddings, Reader, Reranker)",
   "cat": "embed",
