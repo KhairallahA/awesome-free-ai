@@ -4,10 +4,10 @@
 
 <br/>
 
-[![Verified free services](https://img.shields.io/badge/verified_free_services-142-6C5CE7?style=flat-square)](#-contents)
-[![Free LLM APIs](https://img.shields.io/badge/free_LLM_APIs-94-6C5CE7?style=flat-square)](#-free-llm--chat-apis-94)
+[![Verified free services](https://img.shields.io/badge/verified_free_services-143-6C5CE7?style=flat-square)](#-contents)
+[![Free LLM APIs](https://img.shields.io/badge/free_LLM_APIs-95-6C5CE7?style=flat-square)](#-free-llm--chat-apis-95)
 [![$0 model endpoints](https://img.shields.io/badge/$0_model_endpoints-110-00B894?style=flat-square)](models/README.md)
-[![No card](https://img.shields.io/badge/no_credit_card-71-00B894?style=flat-square)](#-contents)
+[![No card](https://img.shields.io/badge/no_credit_card-72-00B894?style=flat-square)](#-contents)
 [![Last checked](https://img.shields.io/badge/checked-2026--12--15-1f7a5a?style=flat-square)](#-how-this-list-is-checked)
 [![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
 
@@ -24,14 +24,14 @@
 
 ## ⚡ What is this?
 
-Every way to use AI for $0 in December 2026, in one place: **142 free services** in 7 categories, **94 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
+Every way to use AI for $0 in December 2026, in one place: **143 free services** in 7 categories, **95 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
 
 Each row has the exact free offer, the **honest limits**, whether a card is needed, and a **proof link** to the provider's own page. Offers that ended this year are not listed.
 
 | Symbol | Meaning |
 |---|---|
 | 🟢 Always free (63) | A permanent free tier or free models |
-| 🔁 Renews (38) | Free credits that refill daily or monthly |
+| 🔁 Renews (39) | Free credits that refill daily or monthly |
 | 🎁 One-time (41) | Sign-up credit or trial. Good for testing, not for living on |
 | ✅ / 💳 / ❔ | No card needed / card needed / not stated by the provider |
 
@@ -80,7 +80,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 
 | Section | Entries | Go |
 |---|---|---|
-| 🧠 Free LLM & chat APIs | **94** | [jump](#-free-llm--chat-apis-94) · [page](providers/llm.md) |
+| 🧠 Free LLM & chat APIs | **95** | [jump](#-free-llm--chat-apis-95) · [page](providers/llm.md) |
 | 👨‍💻 Free coding agents & IDEs | **11** | [jump](#-free-coding-agents--ides-11) · [page](providers/coding.md) |
 | 🎨 Image, video & voice APIs | **8** | [jump](#-image-video--voice-apis-8) · [page](providers/media.md) |
 | 🧬 Embeddings & rerank | **3** | [jump](#-embeddings--rerank-3) · [page](providers/embed.md) |
@@ -88,7 +88,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | ⚡ Free GPUs & notebooks | **4** | [jump](#-free-gpus--notebooks-4) · [page](providers/gpu.md) |
 | 💻 Run it locally (unlimited) | **13** | [jump](#-run-it-locally-unlimited-13) · [page](providers/local.md) |
 
-## 🧠 Free LLM & chat APIs (94)
+## 🧠 Free LLM & chat APIs (95)
 
 | Service | Type | What you get for $0 | OpenAI-compatible base URL | Limits (honest) | Card | Source |
 |---|---|---|---|---|---|---|
@@ -154,6 +154,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | [**Token Harbor**](https://tokenharbor.ai) | 🔁 Renews | Free $0 plan: free allowance on a rolling 7-day period (DeepSeek V4.1 Flash, MiMo V2.6 Flash) | — | Allowance size not published; no card; free routes need opt-in; free-route prompts may be kept or trained on | ✅ | [proof](https://tokenharbor.ai/pricing) |
 | [**Vercel AI Gateway**](https://vercel.com/ai-gateway) | 🔁 Renews | $5 of free AI Gateway credits per month on free tier eligible models | `https://ai-gateway.vercel.sh/v1` | Only a subset of models, with lower per-model rate limits; monthly free credit stops once you buy credits | ✅ | [proof](https://vercel.com/docs/ai-gateway/pricing) |
 | [**VLM Run Gateway**](https://docs.vlm.run/gateway/rate-limits) | 🔁 Renews | Anonymous use without a key: 100 requests/day and $2.00 spend cap per client IP per day | `https://gateway.vlm.run/v1/openai` | 10/min and 30/hr anonymous limits; API key calls are billed to your organization | ✅ | [proof](https://docs.vlm.run/gateway/authentication) |
+| [**X-APIKEY**](https://x-apikey.com/free-token) | 🔁 Renews | Daily Free Token check-in: 100 requests/day and 3,000,000 tokens/model/day for deepseek-v4.1-flash-1017 and hy4-flash (reset 00:00 UTC+7); referral bonus +50 requests and +2,000,000 tokens | `https://api.x-apikey.com/v1` | Daily quotas reset at 00:00 UTC+7; check-in requires CAPTCHA; credential auto-issued; other usage is self-serve pay-as-you-go from ~1 USD | ✅ | [proof](https://x-apikey.com/free-token) |
 | [**Zro (MoonMath)**](https://zro.moonmath.ai) | 🔁 Renews | Free daily usage on DeepSeek V4.1 Flash, resets every day | `https://zro.moonmath.ai/v1` | Daily amount not published; free-allowance requests may have content and logs retained | ❔ | [proof](https://zro.moonmath.ai/pricing) |
 | [**AI21 Studio**](https://studio.ai21.com) | 🎁 One-time | Free trial: $10 credits for 7 days, no credit card needed | — | Trial expires after 7 days; then pay as you go | ✅ | [proof](https://www.ai21.com/pricing/) |
 | [**AIHubMix (free models)**](https://aihubmix.com) | 🎁 One-time | 84 free ($0) models; every new account gets 10 trial calls total, no card | `https://aihubmix.com/v1` | Daily quotas (100 requests, 1M tokens/day, 10/min) only after a one-time $1 top-up; trial calls never expire | ✅ | [proof](https://aihubmix.com/models/free) |

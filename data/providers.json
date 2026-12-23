@@ -1986,5 +1986,19 @@
   "openai_compatible": true,
   "evidence_url": "https://docs.nscale.com/changelog/changelog",
   "checked": "2026-12-15"
+ },
+ {
+  "id": "x-apikey",
+  "name": "X-APIKEY",
+  "cat": "llm",
+  "tier": "renewable",
+  "url": "https://x-apikey.com/free-token",
+  "base_url": "https://api.x-apikey.com/v1",
+  "free": "Daily Free Token check-in: 100 requests/day and 3,000,000 tokens/model/day for deepseek-v4.1-flash-1017 and hy4-flash (reset 00:00 UTC+7); referral bonus +50 requests and +2,000,000 tokens",
+  "limits": "Daily quotas reset at 00:00 UTC+7; check-in requires CAPTCHA; credential auto-issued; other usage is self-serve pay-as-you-go from ~1 USD",
+  "card": false,
+  "openai_compatible": true,
+  "evidence_url": "https://x-apikey.com/free-token",
+  "checked": "2026-12-23"
  }
 ]
