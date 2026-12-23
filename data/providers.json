@@ -1987,4 +1987,19 @@
   "evidence_url": "https://docs.nscale.com/changelog/changelog",
   "checked": "2026-12-15"
  }
+,
+ {
+  "id": "nexroute",
+  "name": "NexRoute",
+  "cat": "llm",
+  "tier": "trial",
+  "url": "https://nexroute.run",
+  "base_url": "https://nexroute.run/v1",
+  "free": "$0.30 one-time credit for linking a Telegram account; no credit card",
+  "limits": "One-time, one per Telegram account; 3 requests/second per key until the account has deposited $2 or more in total, then 30; no daily quota; top-ups are crypto only (USDT)",
+  "card": false,
+  "openai_compatible": true,
+  "evidence_url": "https://nexroute.run/",
+  "checked": "2026-12-24"
+ }
 ]

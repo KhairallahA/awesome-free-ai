@@ -4,10 +4,10 @@
 
 <br/>
 
-[![Verified free services](https://img.shields.io/badge/verified_free_services-142-6C5CE7?style=flat-square)](#-contents)
-[![Free LLM APIs](https://img.shields.io/badge/free_LLM_APIs-94-6C5CE7?style=flat-square)](#-free-llm--chat-apis-94)
+[![Verified free services](https://img.shields.io/badge/verified_free_services-143-6C5CE7?style=flat-square)](#-contents)
+[![Free LLM APIs](https://img.shields.io/badge/free_LLM_APIs-95-6C5CE7?style=flat-square)](#-free-llm--chat-apis-95)
 [![$0 model endpoints](https://img.shields.io/badge/$0_model_endpoints-110-00B894?style=flat-square)](models/README.md)
-[![No card](https://img.shields.io/badge/no_credit_card-71-00B894?style=flat-square)](#-contents)
+[![No card](https://img.shields.io/badge/no_credit_card-72-00B894?style=flat-square)](#-contents)
 [![Last checked](https://img.shields.io/badge/checked-2026--12--15-1f7a5a?style=flat-square)](#-how-this-list-is-checked)
 [![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
 
@@ -24,7 +24,7 @@
 
 ## ⚡ What is this?
 
-Every way to use AI for $0 in December 2026, in one place: **142 free services** in 7 categories, **94 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
+Every way to use AI for $0 in December 2026, in one place: **143 free services** in 7 categories, **95 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
 
 Each row has the exact free offer, the **honest limits**, whether a card is needed, and a **proof link** to the provider's own page. Offers that ended this year are not listed.
 
@@ -32,10 +32,10 @@ Each row has the exact free offer, the **honest limits**, whether a card is need
 |---|---|
 | 🟢 Always free (63) | A permanent free tier or free models |
 | 🔁 Renews (38) | Free credits that refill daily or monthly |
-| 🎁 One-time (41) | Sign-up credit or trial. Good for testing, not for living on |
+| 🎁 One-time (42) | Sign-up credit or trial. Good for testing, not for living on |
 | ✅ / 💳 / ❔ | No card needed / card needed / not stated by the provider |
 
-> **How the numbers work.** 110 endpoints (89 unique model names) are $0 to call. A further 542 are callable through providers that cover them with a free-credit balance, and we list those separately instead of counting them as "free".
+> **How the numbers work.** 110 endpoints (89 unique model names) are $0 to call. A further 570 are callable through providers that cover them with a free-credit balance, and we list those separately instead of counting them as "free".
 
 ## 🚀 60-second start
 
@@ -80,7 +80,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 
 | Section | Entries | Go |
 |---|---|---|
-| 🧠 Free LLM & chat APIs | **94** | [jump](#-free-llm--chat-apis-94) · [page](providers/llm.md) |
+| 🧠 Free LLM & chat APIs | **95** | [jump](#-free-llm--chat-apis-95) · [page](providers/llm.md) |
 | 👨‍💻 Free coding agents & IDEs | **11** | [jump](#-free-coding-agents--ides-11) · [page](providers/coding.md) |
 | 🎨 Image, video & voice APIs | **8** | [jump](#-image-video--voice-apis-8) · [page](providers/media.md) |
 | 🧬 Embeddings & rerank | **3** | [jump](#-embeddings--rerank-3) · [page](providers/embed.md) |
@@ -88,7 +88,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | ⚡ Free GPUs & notebooks | **4** | [jump](#-free-gpus--notebooks-4) · [page](providers/gpu.md) |
 | 💻 Run it locally (unlimited) | **13** | [jump](#-run-it-locally-unlimited-13) · [page](providers/local.md) |
 
-## 🧠 Free LLM & chat APIs (94)
+## 🧠 Free LLM & chat APIs (95)
 
 | Service | Type | What you get for $0 | OpenAI-compatible base URL | Limits (honest) | Card | Source |
 |---|---|---|---|---|---|---|
@@ -173,6 +173,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | [**Infercom (SambaNova EU)**](https://cloud.infercom.ai/plans) | 🎁 One-time | EUR 5 in free API credits on signup, no credit card required | `https://api.infercom.ai/v1` | Initial credits expire in 90 days | ✅ | [proof](https://cloud.infercom.ai/plans) |
 | [**Infomaniak AI Services**](https://www.infomaniak.com/en/hosting/ai-services) | 🎁 One-time | Get 1M free credits, then pay as you go | `not published` | not published | 💳 | [proof](https://www.infomaniak.com/en/hosting/ai-services/prices) |
 | [**Liquid AI Console API**](https://www.liquid.ai/api) | 🎁 One-time | Every new Liquid Console organization gets $2 in credit | `https://api.liquid.ai/openai/v1` | not published | ❔ | [proof](https://www.liquid.ai/api) |
+| [**NexRoute**](https://nexroute.run) | 🎁 One-time | $0.30 one-time credit for linking a Telegram account; no credit card | `https://nexroute.run/v1` | One-time, one per Telegram account; 3 requests/second per key until the account has deposited $2 or more in total, then 30; no daily quota; top-ups are crypto only (USDT) | ✅ | [proof](https://nexroute.run/) |
 | [**Novita AI**](https://novita.ai) | 🎁 One-time | Eligible trial credits for new accounts; amount not published | `https://api.novita.ai/openai` | LLM API is usage-based; trial credits cover usage only if eligible, per offer terms | ❔ | [proof](https://novita.ai/pricing) |
 | [**Nscale**](https://docs.nscale.com/changelog/changelog) | 🎁 One-time | Every new account gets $5 free credit to experiment | `https://inference.api.nscale.com/v1` | One-time starter credit | ❔ | [proof](https://docs.nscale.com/changelog/changelog) |
 | [**Public AI Inference Utility**](https://publicai.co/) | 🎁 One-time | Every new user account receives $2 of free starter credit | `https://api.publicai.co/v1` | Rate limits depend on plan tier (Free, Plus, Pro, Enterprise); exact free limits not published on this page | ❔ | [proof](https://platform.publicai.co/docs) |

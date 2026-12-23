@@ -4254,4 +4254,145 @@
   "model": "zai/glm-5v-turbo",
   "how": "monthly free credits"
  }
+,
+ {
+  "provider": "nexroute",
+  "model": "aura-2-en",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "aura-2-es",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "nova-3",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "whisper",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "whisper-large-v3-turbo",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "gemma-sea-lion-v4-27b-it",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "granite-4.0-h-micro",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "llama-3.3-70b-instruct-fp8-fast",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "phonellm-mini-alpha-2",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "bge-base-en-v1.5",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "bge-large-en-v1.5",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "bge-m3",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "bge-small-en-v1.5",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "embeddinggemma-2",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "plamo-embedding-1b",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "qwen3-embedding-0.6b",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "flux-1-schnell",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "flux-2-dev",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "flux-2-klein-4b",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "flux-2-klein-9b",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "gemma-4-26b-a4b-it",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "glm-4.7-flash",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "gpt-oss-120b",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "gpt-oss-20b",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "qwen2.5-coder-32b-instruct",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "qwen3.8-27b",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "llama-4-scout-17b-16e-instruct",
+  "how": "one-time trial credit"
+ },
+ {
+  "provider": "nexroute",
+  "model": "moondream3.1-9b-a2b",
+  "how": "one-time trial credit"
+ }
 ]
