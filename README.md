@@ -203,7 +203,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | [**OpenHands**](https://github.com/OpenHands/OpenHands) | 🟢 Always free | Free, open-source (MIT) self-hosted developer agent | Bring your own model; optional paid OpenHands Cloud | ✅ | [proof](https://github.com/OpenHands/OpenHands) |
 | [**Qwen Code**](https://github.com/QwenLM/qwen-code) | 🟢 Always free | Free, open-source (Apache-2.0) terminal coding agent | Tool is free; Qwen OAuth now needs a Plus or Pro subscription, otherwise bring your own API key or local model | ✅ | [proof](https://github.com/QwenLM/qwen-code) |
 
-## 🎨 Image, video & voice APIs (8)
+## 🎨 Image, video & voice APIs (9)
 
 | Service | Type | What you get for $0 | Limits (honest) | Card | Source |
 |---|---|---|---|---|---|
@@ -215,6 +215,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | [**Runware**](https://runware.ai) | 🎁 One-time | $2 in free credits for new users who sign up with a business email | Business email required; one-time credit | ❔ | [proof](https://runware.ai/pricing) |
 | [**Speechmatics**](https://www.speechmatics.com) | 🎁 One-time | $100 in free credits on sign-up | Sign-up bonus credits last 12 months | ❔ | [proof](https://www.speechmatics.com/pricing) |
 | [**Stability AI Platform**](https://platform.stability.ai) | 🎁 One-time | 25 free credits to get started (1 credit = $0.01) | One-time starting credits | ❔ | [proof](https://docs.stability.ai/pricing) |
+| [**aivd.ai MCP**](https://aivd.ai) | 🟢 Always free | Free read-only Remote MCP (`https://aivd.ai/api/mcp`) for 60+ live AI video model specs & cost estimation, plus no-login video cost calculator & video-to-prompt | Read-only MCP & web utility tools are free forever; video rendering uses paid credits from $4.9 | ✅ | [proof](https://aivd.ai/pricing.md) |
 
 ## 🧬 Embeddings & rerank (3)
 
