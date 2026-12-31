@@ -1992,14 +1992,14 @@
   "id": "nexroute",
   "name": "NexRoute",
   "cat": "llm",
-  "tier": "trial",
+  "tier": "permanent",
   "url": "https://nexroute.run",
   "base_url": "https://nexroute.run/v1",
-  "free": "$0.30 one-time credit for linking a Telegram account; no credit card",
-  "limits": "One-time, one per Telegram account; 3 requests/second per key until the account has deposited $2 or more in total, then 30; no daily quota; top-ups are crypto only (USDT)",
+  "free": "Permanent free tier: 2 free models (`granite-4.0-h-micro`, `bge-base-en-v1.5`), 10,000 tokens and 20 requests a day by e-mail (30,000 tokens and 60 requests with a Telegram account linked); plus a $0.30 one-time credit for linking Telegram; no credit card",
+  "limits": "Free tier: resets at 00:00 UTC, 1 request/second per key, one request at a time, max_tokens up to 512; past the daily quota the free models are served for the balance, else HTTP 429 until the reset; the $0.30 credit is one-time, one per Telegram account; 3 requests/second per key until the account has deposited $2 or more in total, then 30; top-ups are crypto only (USDT)",
   "card": false,
   "openai_compatible": true,
   "evidence_url": "https://nexroute.run/",
-  "checked": "2026-12-24"
+  "checked": "2026-12-31"
  }
 ]
