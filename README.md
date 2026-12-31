@@ -4,10 +4,10 @@
 
 <br/>
 
-[![Verified free services](https://img.shields.io/badge/verified_free_services-142-6C5CE7?style=flat-square)](#-contents)
-[![Free LLM APIs](https://img.shields.io/badge/free_LLM_APIs-94-6C5CE7?style=flat-square)](#-free-llm--chat-apis-94)
-[![$0 model endpoints](https://img.shields.io/badge/$0_model_endpoints-110-00B894?style=flat-square)](models/README.md)
-[![No card](https://img.shields.io/badge/no_credit_card-71-00B894?style=flat-square)](#-contents)
+[![Verified free services](https://img.shields.io/badge/verified_free_services-143-6C5CE7?style=flat-square)](#-contents)
+[![Free LLM APIs](https://img.shields.io/badge/free_LLM_APIs-95-6C5CE7?style=flat-square)](#-free-llm--chat-apis-95)
+[![$0 model endpoints](https://img.shields.io/badge/$0_model_endpoints-112-00B894?style=flat-square)](models/README.md)
+[![No card](https://img.shields.io/badge/no_credit_card-72-00B894?style=flat-square)](#-contents)
 [![Last checked](https://img.shields.io/badge/checked-2026--12--15-1f7a5a?style=flat-square)](#-how-this-list-is-checked)
 [![License](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
 
@@ -24,18 +24,18 @@
 
 ## ⚡ What is this?
 
-Every way to use AI for $0 in December 2026, in one place: **142 free services** in 7 categories, **94 of them free LLM APIs**, plus **110 model endpoints that cost $0** across 4 providers (checked live from each provider's own `/models` API).
+Every way to use AI for $0 in December 2026, in one place: **143 free services** in 7 categories, **95 of them free LLM APIs**, plus **112 model endpoints that cost $0** across 5 providers (checked live from each provider's own `/models` API).
 
 Each row has the exact free offer, the **honest limits**, whether a card is needed, and a **proof link** to the provider's own page. Offers that ended this year are not listed.
 
 | Symbol | Meaning |
 |---|---|
-| 🟢 Always free (63) | A permanent free tier or free models |
+| 🟢 Always free (64) | A permanent free tier or free models |
 | 🔁 Renews (38) | Free credits that refill daily or monthly |
 | 🎁 One-time (41) | Sign-up credit or trial. Good for testing, not for living on |
 | ✅ / 💳 / ❔ | No card needed / card needed / not stated by the provider |
 
-> **How the numbers work.** 110 endpoints (89 unique model names) are $0 to call. A further 542 are callable through providers that cover them with a free-credit balance, and we list those separately instead of counting them as "free".
+> **How the numbers work.** 112 endpoints (91 unique model names) are $0 to call. A further 567 are callable through providers that cover them with a free-credit balance, and we list those separately instead of counting them as "free".
 
 ## 🚀 60-second start
 
@@ -80,7 +80,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 
 | Section | Entries | Go |
 |---|---|---|
-| 🧠 Free LLM & chat APIs | **94** | [jump](#-free-llm--chat-apis-94) · [page](providers/llm.md) |
+| 🧠 Free LLM & chat APIs | **95** | [jump](#-free-llm--chat-apis-95) · [page](providers/llm.md) |
 | 👨‍💻 Free coding agents & IDEs | **11** | [jump](#-free-coding-agents--ides-11) · [page](providers/coding.md) |
 | 🎨 Image, video & voice APIs | **8** | [jump](#-image-video--voice-apis-8) · [page](providers/media.md) |
 | 🧬 Embeddings & rerank | **3** | [jump](#-embeddings--rerank-3) · [page](providers/embed.md) |
@@ -88,7 +88,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | ⚡ Free GPUs & notebooks | **4** | [jump](#-free-gpus--notebooks-4) · [page](providers/gpu.md) |
 | 💻 Run it locally (unlimited) | **13** | [jump](#-run-it-locally-unlimited-13) · [page](providers/local.md) |
 
-## 🧠 Free LLM & chat APIs (94)
+## 🧠 Free LLM & chat APIs (95)
 
 | Service | Type | What you get for $0 | OpenAI-compatible base URL | Limits (honest) | Card | Source |
 |---|---|---|---|---|---|---|
@@ -108,6 +108,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | [**Merkium**](https://www.merkium.nl/pricing) | 🟢 Always free | Current models available through the Merkium API at no charge | `https://chat.merkium.nl/api/v1` | Pricing may change; free tier 30 requests per minute per API key, one request every 2 seconds | ❔ | [proof](https://www.merkium.nl/pricing) |
 | [**Mixlayer**](https://docs.mixlayer.com/credits-and-limits) | 🟢 Always free | Free model qwen/qwen3.5-4b-free at $0.00 per 1M input and output tokens | `https://mixlayer.ai/v1` | Free models do not require prepaid credit; free-model rate limits not published | ❔ | [proof](https://mixlayer.com/pricing) |
 | [**ModelScope API-Inference**](https://modelscope.cn) | 🟢 Always free | Free API-Inference calls on open models for registered users; limits adjust dynamically | `https://api-inference.modelscope.cn/v1/` | Needs Alibaba Cloud account binding and real-name verification; non-commercial; single-concurrency target | ✅ | [proof](https://www.modelscope.cn/docs/model-service/API-Inference/limits) |
+| [**NexRoute**](https://nexroute.run) | 🟢 Always free | Permanent free tier: 2 free models (`granite-4.0-h-micro`, `bge-base-en-v1.5`), 100,000 tokens and 200 requests a day for every account right after e-mail sign-up, forever free (no Telegram, phone or KYC; an optional linked Telegram does not change the quota); plus an optional $0.30 one-time credit for linking Telegram, for the paid models; no credit card | `https://nexroute.run/v1` | Free tier: resets at 00:00 UTC, 1 request/second per key, one request at a time, max_tokens above 2048 (or absent) treated as 2048 on free requests; past the daily quota the free models are served for the balance, else HTTP 429 until the reset; the $0.30 credit is one-time, one per Telegram account; 3 requests/second per key until the account has deposited $2 or more in total, then 30; top-ups are crypto only (USDT) | ✅ | [proof](https://nexroute.run/) |
 | [**NLP Cloud**](https://nlpcloud.com/) | 🟢 Always free | Free plan at $0 to test the models, no credit card | — | Throughput very limited; 2 parallel requests; free-plan request rate marked Variable | ✅ | [proof](https://nlpcloud.com/pricing.html) |
 | [**Nous Portal**](https://portal.nousresearch.com) | 🟢 Always free | Free model in catalog: Upstage Solar Mini 4.5 (free), priced FREE | `https://inference-api.nousresearch.com/v1` | Free-model rate limits not published; other models are paid per token or discounted | ❔ | [proof](https://portal.nousresearch.com/models) |
 | [**NVIDIA NIM (build.nvidia.com)**](https://build.nvidia.com) | 🟢 Always free | Free access to NIM API endpoints for prototyping for NVIDIA Developer Program members | `https://integrate.api.nvidia.com/v1` | For prototyping and development, not production; production needs NVIDIA AI Enterprise license | ❔ | [proof](https://docs.api.nvidia.com/nim/docs/product) |

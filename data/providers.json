@@ -1987,4 +1987,19 @@
   "evidence_url": "https://docs.nscale.com/changelog/changelog",
   "checked": "2026-12-15"
  }
+,
+ {
+  "id": "nexroute",
+  "name": "NexRoute",
+  "cat": "llm",
+  "tier": "permanent",
+  "url": "https://nexroute.run",
+  "base_url": "https://nexroute.run/v1",
+  "free": "Permanent free tier: 2 free models (`granite-4.0-h-micro`, `bge-base-en-v1.5`), 100,000 tokens and 200 requests a day for every account right after e-mail sign-up, forever free (no Telegram, phone or KYC; an optional linked Telegram does not change the quota); plus an optional $0.30 one-time credit for linking Telegram, for the paid models; no credit card",
+  "limits": "Free tier: resets at 00:00 UTC, 1 request/second per key, one request at a time, max_tokens above 2048 (or absent) treated as 2048 on free requests; past the daily quota the free models are served for the balance, else HTTP 429 until the reset; the $0.30 credit is one-time, one per Telegram account; 3 requests/second per key until the account has deposited $2 or more in total, then 30; top-ups are crypto only (USDT)",
+  "card": false,
+  "openai_compatible": true,
+  "evidence_url": "https://nexroute.run/",
+  "checked": "2026-12-31"
+ }
 ]
