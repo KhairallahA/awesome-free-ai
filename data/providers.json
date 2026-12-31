@@ -1986,5 +1986,19 @@
   "openai_compatible": true,
   "evidence_url": "https://docs.nscale.com/changelog/changelog",
   "checked": "2026-12-15"
+ },
+ {
+  "id": "builditomi-arka",
+  "name": "Arka API (BuildItOmi)",
+  "cat": "llm",
+  "tier": "trial",
+  "url": "https://arka.builditomi.com/docs",
+  "base_url": "https://api.builditomi.com/v1",
+  "free": "1,000,000 free tokens once per account, input and output counted together; model arka-1.3-max takes text, images and speech",
+  "limits": "One-time grant, does not expire; then $0.10 per million input tokens and $0.40 per million output tokens",
+  "card": false,
+  "openai_compatible": true,
+  "evidence_url": "https://arka.builditomi.com/billing",
+  "checked": "2026-12-31"
  }
 ]
