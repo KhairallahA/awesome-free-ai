@@ -246,6 +246,7 @@ More: [Python with automatic failover](examples/python_failover.py) · [curl acr
 | [**Hugging Face Spaces (ZeroGPU)**](https://huggingface.co/spaces) | 🔁 Renews | Use ZeroGPU Spaces free: 5 minutes of daily GPU quota for free accounts (2 min unauthenticated) | Gradio/Docker Space creation needs a paid plan, except 2 ZeroGPU Spaces for accounts in good standing | ❔ | [proof](https://huggingface.co/docs/hub/spaces-zerogpu) |
 | [**Kaggle Notebooks**](https://www.kaggle.com/code) | 🔁 Renews | Free NVIDIA P100 or T4 GPUs and TPU v3-8 in notebooks | Weekly GPU quota of 30 hours, sometimes higher; 12 hour sessions; phone verification not stated on docs | ❔ | [proof](https://www.kaggle.com/docs/efficient-gpu-usage.md) |
 | [**Modal**](https://modal.com) | 🔁 Renews | $30 per month of free compute credits on the Starter plan | Credits do not cover Model APIs, billed from the first token; card requirement not stated | ❔ | [proof](https://modal.com/pricing) |
+| [**BotsTest AI Lab**](https://ai.botstest.com/) | 🟢 Always free | Free browser 3D robotics & embodied-AI simulation lab (74 robots, MuJoCo WASM + Rapier3D) | No account required; runs client-side in browser |
 
 ## 💻 Run it locally (unlimited) (13)
 
