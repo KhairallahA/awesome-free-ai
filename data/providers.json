@@ -1986,5 +1986,19 @@
   "openai_compatible": true,
   "evidence_url": "https://docs.nscale.com/changelog/changelog",
   "checked": "2026-12-15"
+ },
+ {
+  "id": "ai-api",
+  "name": "AI API (aiapi.network)",
+  "cat": "llm",
+  "tier": "trial",
+  "url": "https://aiapi.network/free",
+  "base_url": "https://api.aiapi.network/v1",
+  "free": "DeepSeek V3.1 and other text models at $0 until 31 January 2027, 23:59 UTC",
+  "limits": "While places last; 20 requests/min, 4 at a time, 16,384 tokens per answer; daily budget shared by all accounts, then paused until 00:00 UTC",
+  "card": false,
+  "openai_compatible": true,
+  "evidence_url": "https://aiapi.network/free",
+  "checked": "2027-01-01"
  }
 ]
